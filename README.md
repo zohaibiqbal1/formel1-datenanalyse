@@ -22,7 +22,7 @@ Das Projekt wurde mit Python und Jupyter Notebook im Rahmen einer universitären
 ## Projektstruktur
 
 ```txt
-formula1-data-analysis/
+formula1-dataanalysis/
 │
 ├── data/
 ├── notebooks/
